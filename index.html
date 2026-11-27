@@ -53,21 +53,31 @@
   button{font:inherit;font-size:14px;font-weight:700;border:1px solid #cfc8b8;background:#fff;
     color:#1a1814;-webkit-text-fill-color:#1a1814;border-radius:8px;padding:7px 14px;cursor:pointer}
   button:hover{border-color:var(--accent);background:#fff6d6}
-  .links{display:flex;gap:10px;flex-wrap:wrap;margin-left:auto}
+  .top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+  .top .sub{margin-bottom:0}
+  .links{display:flex;gap:10px;flex-wrap:wrap}
   .link-btn{display:inline-flex;align-items:center;gap:6px;font-size:16px;font-weight:800;text-decoration:none;
     color:#fff;-webkit-text-fill-color:#fff;padding:10px 20px;border-radius:999px;
     box-shadow:0 4px 12px rgba(0,0,0,.18);transition:transform .12s, box-shadow .12s}
   .link-btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.25)}
   .link-btn.site{background:linear-gradient(135deg,#ff8a00,#ff3d6e)}
   .link-btn.discord{background:linear-gradient(135deg,#5865f2,#8b5cf6)}
-  @media (max-width:620px){.links{margin-left:0;width:100%}.link-btn{flex:1;justify-content:center}}
+  @media (max-width:620px){.links{width:100%}.link-btn{flex:1;justify-content:center}}
   .note{font-size:13px;color:var(--muted)}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>精森天翼 前／後延遲計算器</h1>
-  <p class="sub">填入數值會即時計算。結果 ≤ 0 代表達成陣消；數值越低，越接近陣消。</p>
+  <header class="top">
+    <div>
+      <h1>精森天翼 前／後延遲計算器</h1>
+      <p class="sub">填入數值會即時計算。結果 ≤ 0 代表達成陣消；數值越低，越接近陣消。</p>
+    </div>
+    <div class="links">
+      <a class="link-btn site" href="https://talesweaverjinsen.netlify.app/" target="_blank" rel="noopener">🏠 官方網站</a>
+      <a class="link-btn discord" href="https://discord.gg/EVnZmT3Bv" target="_blank" rel="noopener">💬 加入 Discord</a>
+    </div>
+  </header>
 
   <div class="card">
     <h2 class="big">人物面板能力值</h2>
@@ -131,13 +141,9 @@
         <div class="calc" id="postCalc"></div>
       </div>
     </div>
-    <div class="actions" style="align-items:center">
+    <div class="actions">
       <button id="clear">全部清空</button>
       <button id="example">填入範例數值</button>
-      <div class="links">
-        <a class="link-btn site" href="https://talesweaverjinsen.netlify.app/" target="_blank" rel="noopener">🏠 官方網站</a>
-        <a class="link-btn discord" href="https://discord.gg/EVnZmT3Bv" target="_blank" rel="noopener">💬 加入 Discord</a>
-      </div>
     </div>
   </div>
 
