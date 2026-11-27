@@ -53,6 +53,14 @@
   button{font:inherit;font-size:14px;font-weight:700;border:1px solid #cfc8b8;background:#fff;
     color:#1a1814;-webkit-text-fill-color:#1a1814;border-radius:8px;padding:7px 14px;cursor:pointer}
   button:hover{border-color:var(--accent);background:#fff6d6}
+  .links{display:flex;gap:10px;flex-wrap:wrap;margin-left:auto}
+  .link-btn{display:inline-flex;align-items:center;gap:6px;font-size:16px;font-weight:800;text-decoration:none;
+    color:#fff;-webkit-text-fill-color:#fff;padding:10px 20px;border-radius:999px;
+    box-shadow:0 4px 12px rgba(0,0,0,.18);transition:transform .12s, box-shadow .12s}
+  .link-btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.25)}
+  .link-btn.site{background:linear-gradient(135deg,#ff8a00,#ff3d6e)}
+  .link-btn.discord{background:linear-gradient(135deg,#5865f2,#8b5cf6)}
+  @media (max-width:620px){.links{margin-left:0;width:100%}.link-btn{flex:1;justify-content:center}}
   .note{font-size:13px;color:var(--muted)}
 </style>
 </head>
@@ -123,9 +131,13 @@
         <div class="calc" id="postCalc"></div>
       </div>
     </div>
-    <div class="actions">
+    <div class="actions" style="align-items:center">
       <button id="clear">全部清空</button>
       <button id="example">填入範例數值</button>
+      <div class="links">
+        <a class="link-btn site" href="https://talesweaverjinsen.netlify.app/" target="_blank" rel="noopener">🏠 官方網站</a>
+        <a class="link-btn discord" href="https://discord.gg/EVnZmT3Bv" target="_blank" rel="noopener">💬 加入 Discord</a>
+      </div>
     </div>
   </div>
 
